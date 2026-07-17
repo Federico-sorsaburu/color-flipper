@@ -1,6 +1,6 @@
 const boton =  document.querySelector('button')
 const color = document.getElementById('color')
-
+ 
 function generarColorHexAleatorio(){
     let digitos = '0123456789ABCDEF'
     let colorHex = "#"
@@ -16,4 +16,9 @@ boton.addEventListener('click', function() {
     color.textContent = colorAleatorio;
     //actualizamos color de fondo 
     document.body.style.backgroundColor = colorAleatorio
+    
 } )
+
+// boton.addEventListener('click', function() {
+//     boton.innerText = "presionaste"
+// })
